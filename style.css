@@ -25,6 +25,78 @@ html, body {
     background-color: #FFFFFF;
     position: fixed;
 }
+.instagramlogo{
+    height: 10vh;
+    width: 100%;
+    padding-left: 20px;
+
+    display: flex;
+    align-items: center;
+
+}
+.instagramlogo img{
+    height: 150px;
+    object-fit: cover;
+}
+.profile{
+    height: 20vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+
+}
+.profile img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 10px;
+}
+.profile h4{
+    font-size: 22px;
+}
+.profile p{
+    font-size: 14px;
+}
+.followercontainer{
+    height: 3vh;
+    width: 100%;
+ 
+    display: flex;
+}
+.followercontent{
+    height: 3vh;
+    width: 100%;
+    margin-bottom:10px ;
+    display: flex;
+}
+.followercontent .fol{
+    font-weight: 400;
+    border: none;
+}
+
+.fol{
+    height: 100%;
+    width: calc(100%/3);
+
+    border-left: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+.username {
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: start;
+justify-content: center;
+    flex-direction: column;
+    padding-left: 26px ;
+}
 .right{
     height: 100%;
     width: 80%;
@@ -83,7 +155,6 @@ html, body {
 }
 .bottomnav{
     width: 100%;
-
     position: fixed;
     top: 10%;
     padding-left: 20px;
@@ -97,7 +168,10 @@ html, body {
     width: 100%;
     display: flex;
     gap: 15px;
+    overflow-x: auto;
+    scrollbar-width: none;
 }
+
 .storycontainer{
     height: 100%;
     width: 90px;
@@ -105,6 +179,14 @@ html, body {
     align-items: center;
     justify-content: center;
     flex-direction: column;
+}
+#highlights{
+   margin-left: 20px;
+   margin-top: 20px;
+   margin-bottom: 10px;
+}
+.sc{
+    padding-left: 20px;
 }
 .circle{
     height: 50px;
@@ -121,60 +203,17 @@ html, body {
   object-position: center;
   border-radius: 50px;
 }
-.instagramlogo{
-    height: 10vh;
+.bottomsection{
+    height: 30vh;
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: start;
-    padding-left: 20px;
-}
-.instagramlogo img{
-    height: 15vh;
-}
-.profilecontainer{
-
-    width:100% ;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-}
-.profilecontainer p{
-    font-size: 22px;
-    font-weight: 500;
-}
-.profilecontainer h5{
-    font-weight: 300;
-    margin-bottom: 20px;
-}
-.profilecircle{
-    height: 100px;
-    overflow: hidden;
-    width: 100px;
-    border-radius: 50px;
     background-color: #F6F6F6;
-    margin-bottom: 20px;
+    margin-top: 20px;
+    padding-left:20px ;
 }
-.profilecircle img{
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-.follow{
+.bottomcontent{
+    display: flex;
+    gap:5px;
     height: 5vh;
     width: 100%;
 
-    display: flex;
-    align-items: center;
-}
-
-.fol{
-    height: 100%;
-    width: calc(100%/3);
-    border-left: 2px solid black;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
