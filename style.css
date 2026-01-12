@@ -16,7 +16,6 @@ html, body {
 .instacontainer{
     height: 100vh;
     width: 100%;
-    background-color: black; 
     display: flex;
 }
 .left{
@@ -108,9 +107,10 @@ justify-content: center;
 .topnav{
     height: 10vh;
     width: 100%;
-    background-color: #F6F6F6;
     position: fixed;
+    z-index: 9999;
     display: flex;
+    top: 0;
 
 }
 .nav{
@@ -121,6 +121,7 @@ justify-content: center;
     display: flex;
     align-items: center;
     padding-left: 20px;
+    color: #000;
 
 }
 
@@ -129,7 +130,7 @@ justify-content: center;
    padding: 10px 20px;
    border-radius: 50px;
    border: none;
-   background-color: #FFFFFF;
+   background-color: #F6F6F6;
    font-size: 18px;
 }
 .topnavleft input:active{
@@ -158,10 +159,14 @@ justify-content: center;
     position: fixed;
     top: 10%;
     padding-left: 20px;
+    z-index: 99999;
+ 
 }
 .bottomnav h4{
     margin-bottom: 4px;
     font-weight: 500;
+    font-size: 20px;
+
 }
 .storiescontainer{
     height: 10vh;
@@ -204,16 +209,84 @@ justify-content: center;
   border-radius: 50px;
 }
 .bottomsection{
-    height: 30vh;
+    min-height: 25vh;
     width: 100%;
-    background-color: #F6F6F6;
     margin-top: 20px;
     padding-left:20px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
 }
 .bottomcontent{
     display: flex;
-    gap:5px;
+    gap:25px;
     height: 5vh;
     width: 100%;
-
+}
+.bottomcontent i{
+    font-size: 23px;
+}
+.logout{
+    margin-top: 60px;
+}
+.feedsection{
+    height: calc(100vh - 22vh);
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-top: 20px;
+}
+.feedsection p{
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.feedcontainer{
+    height: 600px;
+    width: 600px;
+    background-color: white;
+    position: fixed;
+    left: 50%;
+    transform: translate(-25%, 0%);
+    overflow-y: auto;
+    flex-direction: column;
+}
+.post{
+    height: 100%;
+    width: 100%;
+}
+.post img{
+    height: 80%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+.postprofile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.interaction{
+    min-height: 5vh;
+    width: 100%;
+    background-color: #F6F6F6;
+    display: flex;
+   justify-content: center;
+    flex-direction: column;
+}
+.interaction span{
+    font-weight: 300;
+}
+.icons{
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    gap: 20px;
 }
