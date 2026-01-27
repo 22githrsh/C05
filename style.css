@@ -148,7 +148,7 @@ justify-content: center;
 }
 .topnavright button {
     padding: 10px 20px;
-    background-color: #E40976;
+    background-color: blue;
     border: none;
     border-radius: 50px;
     color: white;
@@ -237,56 +237,68 @@ justify-content: center;
     bottom: 0;
     padding-left: 20px;
     padding-top: 5px;
-    padding-top: 20px;
+    padding-top:20px;
 }
 .feedsection p{
     font-weight: 500;
     font-size: 20px;
     margin-bottom: 10px;
 }
-.feedcontainer{
+.post-container{
     height: 600px;
+    overflow: auto;
     width: 600px;
-    background-color: white;
     position: fixed;
-    left: 50%;
-    transform: translate(-25%, 0%);
-    overflow-y: auto;
-    flex-direction: column;
+    right: 20%;
+    scrollbar-width: none;
 }
-.post{
-    height: 100%;
-    width: 100%;
+.cir{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+
+    overflow: hidden;
 }
-.post img{
-    height: 80%;
-    width: 100%;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 5px;
-}
-.postprofile{
+.pfp{
     display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 10px;
-}
-.interaction{
-    min-height: 5vh;
-    width: 100%;
-    background-color: #F6F6F6;
-    display: flex;
-   justify-content: center;
-    flex-direction: column;
-}
-.interaction span{
-    font-weight: 300;
-}
-.icons{
     height: 5vh;
     width: 100%;
+
+    align-items: center;
+  
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.pfp img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+    border-radius: 50px;
+}
+.pfp h1{
+    font-size: 20px;
+}
+.post-image{
+    height: 70%;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.post-image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.engagement-section{
+    height: 5vh;
+    padding: 10px;
+    width: 100%;
     display: flex;
     align-items: center;
-    font-size: 22px;
-    gap: 20px;
+    gap:10px;
+    font-size: 25px;
+}
+.posts{
+    margin-bottom: 5vh;
 }
